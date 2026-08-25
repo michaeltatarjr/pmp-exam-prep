@@ -1,0 +1,303 @@
+:root {
+  color-scheme: dark;
+  --bg: #121820;
+  --panel: #1a2332;
+  --line: #2c3a4f;
+  --text: #eef2f7;
+  --muted: #93a0b3;
+  --accent: #6aa4e8;
+  --accent-text: #0e1520;
+  --warn: #e0b35c;
+  --good: #3fa266;
+  --bad: #d08770;
+  --tap: 44px;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 16px calc(84px + env(safe-area-inset-bottom));
+}
+
+.brand {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.top h1 {
+  margin: 4px 0 8px;
+  font-size: 24px;
+  font-weight: 650;
+  line-height: 1.15;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0 0 12px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.chip,
+.btn,
+.toggle-row {
+  min-height: var(--tap);
+}
+
+.chip,
+.btn {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.chip.active,
+.btn.primary {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: var(--accent);
+}
+
+.btn.ghost {
+  background: transparent;
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.btn-row .btn {
+  flex: 1 1 120px;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 8px 0 16px;
+}
+
+.toggle-row input {
+  width: 44px;
+  height: 24px;
+}
+
+.search {
+  width: 100%;
+  min-height: var(--tap);
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px;
+  min-height: 180px;
+}
+
+.card .cat {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+
+.card .q {
+  font-size: 18px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+.card .a {
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.progress {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+
+.def-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.def-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.def-list strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.def-list p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.viz {
+  margin-bottom: 20px;
+}
+
+.viz h2 {
+  font-size: 18px;
+  margin: 0 0 6px;
+}
+
+.viz p.hint {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0 0 10px;
+}
+
+.boxes {
+  display: grid;
+  gap: 8px;
+}
+
+.boxes.four {
+  grid-template-columns: 1fr 1fr;
+}
+
+.boxes.two {
+  grid-template-columns: 1fr;
+}
+
+.box {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 8px;
+  padding: 10px;
+  min-height: 64px;
+}
+
+.box.accent {
+  border-color: var(--accent);
+}
+
+.box.good {
+  border-color: var(--good);
+}
+
+.box.warn {
+  border-color: var(--warn);
+}
+
+.box.bad {
+  border-color: var(--bad);
+}
+
+.box .n {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.box .label {
+  font-weight: 600;
+  margin: 2px 0;
+}
+
+.box .sub {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.compass {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.install ol {
+  padding-left: 1.2em;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.install li {
+  margin: 8px 0;
+}
+
+.tab-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: #0e141c;
+  border-top: 1px solid var(--line);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.tab {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  min-height: var(--tap);
+}
+
+.tab.active {
+  color: var(--accent);
+}
+
+@media (min-width: 640px) {
+  .boxes.two {
+    grid-template-columns: 1fr 1fr;
+  }
+}
